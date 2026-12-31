@@ -1,0 +1,24 @@
+{
+  "username": "your_instagram_name",
+  "contact_email": "you@example.com",
+  "live": false,
+  "dms_per_minute": 1,
+  "follow_first": true,
+  "reels": {
+    "https://www.instagram.com/reel/ABC123/": {
+      "link": "https://example.com/my-free-guide",
+      "words": ["guide", "prompt"]
+    }
+  },
+  "texts": {
+    "first_dm": [
+      "Hey! 👋 Saw your comment on my reel. Follow me, then tap the button (or just reply here) and I'll send you the link 🙏",
+      "Hi there 🙂 Thanks for the comment! Hit follow, then tap the button or reply with anything, and the link is yours 🙌"
+    ],
+    "button": "Send me the link",
+    "not_following_yet": "I can't see the follow yet 🙈 Tap my name at the top and hit Follow. Already did? Instagram is just slow. Tap the button and the link is yours.",
+    "button_again": "I'm following ✅",
+    "link_dm": "Here you go! 🙂",
+    "public_reply": ["Sent you a DM 📩", "Check your DMs 🙂", "It's in your DMs 🙌", "Just messaged you 🙂"]
+  }
+}
